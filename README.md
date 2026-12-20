@@ -79,3 +79,7 @@ Xcode에서 iPad simulator를 선택한 뒤 Run
 - `[기획서] 아이패드 논문 리딩 최적화 노트 앱 (가칭: PaperCanvas).md`
 - `wiki/README.md`
 - `AGENTS.md`
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다. `PaperCanvas/Resources/SamplePDFs/`의 논문 PDF에는 원래 라이선스가 적용된다.

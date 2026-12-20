@@ -79,3 +79,7 @@ This README was written from the following files and documents in this repositor
 - `[기획서] 아이패드 논문 리딩 최적화 노트 앱 (가칭: PaperCanvas).md`
 - `wiki/README.md`
 - `AGENTS.md`
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT, except Anthropic). Source-available; not an OSI-approved open source license. Third-party material keeps its original license: the paper PDF in `PaperCanvas/Resources/SamplePDFs/`.
